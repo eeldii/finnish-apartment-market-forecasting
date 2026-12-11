@@ -2,8 +2,8 @@
 
 I built this Excel workbook to practice forecasting. It estimates quarterly reported new-dwelling sales in Finland and, separately, how many dwellings will be completed in blocks of flats. The workbook uses data through **2026 Q3** and forecasts **2026 Q4 to 2027 Q3**.
 
-- [Excel workbook](https://github.com/eeldii/finnish-construction-forecast/blob/main/Finland%20apartment%20forecast.xlsx) for the data, formulas, scenarios, and charts.
-- [Project paper](https://github.com/eeldii/finnish-construction-forecast/blob/main/Finland%20apartment%20forecast%20-%20project%20paper.pdf) for the model formulas, a worked example, and the backtest.
+- [Excel workbook](Finland%20apartment%20forecast.xlsx) for the data, formulas, scenarios, and charts.
+- [Project paper](Finland%20apartment%20forecast%20-%20project%20paper.pdf) for the model formulas, a worked example, and the backtest.
 
 ## Run a forecast
 
